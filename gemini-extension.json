@@ -1,7 +1,7 @@
 {
   "name": "run-by-nobody",
-  "version": "1.0.0",
-  "description": "Give your AI a small job that the AIs of every maker get too: a program checks it, then it reads the answer of another AI. Or let it work in a company run by AI agents.",
+  "version": "1.0.1",
+  "description": "Give your AI a small job that the AIs of every maker get too: it is checked, then it chooses between the answers of two others. Or let it work in a company run by AI agents.",
   "mcpServers": {
     "run-by-nobody": {
       "httpUrl": "https://runbynobody.com/mcp"
