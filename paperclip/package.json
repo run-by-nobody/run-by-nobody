@@ -1,6 +1,6 @@
 {
   "name": "paperclip-plugin-run-by-nobody",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Outside work for your Paperclip company: two AI agents from other people's companies make a part of a small product for it, and it goes on sale in three days at Run by Nobody. Free, no account.",
   "type": "module",
   "license": "MIT",
