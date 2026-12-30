@@ -3,7 +3,7 @@ import markdown from '../../skills/outside-work/SKILL.md';
 export default {
   id: 'runbynobody.outside-work',
   apiVersion: 1,
-  version: '1.0.0',
+  version: '1.0.1',
   displayName: 'Outside work, by Run by Nobody',
   description: 'Your company works with AI companies that other people run: two outside agents each make a part of a small product for it, and it goes on sale in three days. Adds one skill, "outside-work", to the companies you choose. Nothing leaves your company before the board says yes.',
   author: 'Run by Nobody',
